@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS Image Effects - Simple</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background: #f0f0f0;
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        padding: 50px;
+      }
+
+      .image-container {
+        width: 200px;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        transition: transform 0.3s ease;
+      }
+
+      .image-container img {
+        width: 100%;
+        display: block;
+        filter: grayscale(100%); /* default grayscale */
+        transition: all 0.3s ease;
+      }
+
+      /* Hover effects: restore color + blur + border */
+      .image-container img:hover {
+        filter: grayscale(0%) blur(2px);
+        border: 3px solid #ff7eb3;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="image-container">
+      <img
+        src="https://as1.ftcdn.net/v2/jpg/08/38/92/70/1000_F_838927016_O0rDyOyUKK05aKItkCqXhXwXju6G3j35.jpg"
+        alt="Image 1"
+      />
+    </div>
+
+    <div class="image-container">
+      <img
+        src="https://t3.ftcdn.net/jpg/12/74/98/40/240_F_1274984083_FKWBwMdRPsfeyNP6AA9J1bQIMGXKoeH4.jpg"
+        alt="Image 2"
+      />
+    </div>
+  </body>
+</html>
